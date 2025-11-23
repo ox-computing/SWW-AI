@@ -44,8 +44,7 @@ Noa Zilberman and Alex Jackson. "The Small World Web of AI". ACM HotNets 2025.
 
 https://doi.org/10.1145/3772356.3772420
 
-
-
+```
 @inproceedings{zilberman2025sww,
 author    = {Zilberman, Noa and Jackson, Alexander},
 title     = {The Small World Web of AI},
@@ -56,4 +55,8 @@ pages     = {42–50},
 numpages  = {9},
 series    = {HotNets '25}
 }
+```
+
+## Acknowledgements
+This work was partly funded by NSF CBET-UKRI EPSRC TECAN (EP/X040828/1).
 
