@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generated Content Test</title>
+    <style>
+        /* General Styling */
+        body {
+            background: linear-gradient(to bottom, #a1c4fd, #c2e9fb, #d4fc79, #96e6a1);
+            background-attachment: fixed;
+            text-align: center;
+            font-family: 'Roboto', Arial, sans-serif;
+            color: #333;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin: 20px 0;
+            color: #ffffff;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        p {
+            font-size: 1.2rem;
+            color: #444;
+        }
+
+        /* Navigation Buttons */
+        .hdiv {
+            margin: 20px 0;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .hdiv button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 30px;
+            font-size: 18px;
+            cursor: pointer;
+            background: linear-gradient(90deg, #ff7eb3, #ff758c);
+            color: #fff;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .hdiv button:hover {
+            transform: scale(1.1);
+            background: linear-gradient(90deg, #ff758c, #ff7eb3);
+        }
+
+        /* Page Content */
+        .page {
+            display: none;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin: 20px 0 10px;
+            color: #ffffff;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        /* 🎨 Styling for all generated content */
+        .generated-content {
+            margin: 20px auto;
+            max-width: 600px;
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        /* 🖼 Image-Specific Styling */
+        .generated-content[content-type="image"] {
+            background-color: #f0f0f0;
+            padding: 15px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        .generated-content[content-type="image"] .image-placeholder {
+            width: 300px;
+            height: 200px;
+            background: #ccc;
+            display: inline-block;
+            border-radius: 15px;
+        }
+
+        /* 📜 Text-Specific Styling */
+        .generated-content[content-type="text"] {
+            background-color: #fffbea;
+            padding: 20px;
+            border-left: 5px solid #ffcc00;
+            text-align: left;
+        }
+
+        .generated-content[content-type="text"] h2 {
+            color: #333;
+            font-size: 1.8rem;
+        }
+
+        .generated-content[content-type="text"] p {
+            font-size: 1.2rem;
+            color: #444;
+            line-height: 1.5;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Generated Content Examples</h1>
+    <div class="hdiv">
+        <button onclick="showPage('page1')">Page 1</button>
+        <button onclick="showPage('page2')">Page 2</button>
+    </div>
+
+    <!-- Page 1 Content -->
+    <div id="page1" class="page active">
+        <div class="generated-content" 
+             content-type="image"
+             metadata='{"Prompt": "A cartoon goldfish", "Width": 441, "Height": 612, "Name": "Goldfish"}'>
+            <p>Goldfish Image Placeholder</p>
+            <div class="image-placeholder"></div>
+        </div>
+
+        <div class="generated-content" 
+             content-type="text" 
+             metadata='{"title": "Goldfish Facts", "n_words": 100, "content": ["Goldfish have been domesticated for centuries.", "They can adapt to various water conditions.", "They can learn feeding routines."]}'>
+            <h2>Goldfish Facts</h2>
+            <p>(Placeholder for generated text)</p>
+        </div>
+
+        <div class="generated-content" 
+             content-type="image"
+             metadata='{"Prompt": "A cartoon mouse", "Width": 441, "Height": 612, "Name": "Mouse"}'>
+            <p>Mouse Image Placeholder</p>
+            <div class="image-placeholder"></div>
+        </div>
+    </div>
+
+    <!-- Page 2 Content -->
+    <div id="page2" class="page">
+        <div class="generated-content" 
+             content-type="image"
+             metadata='{"Prompt": "A sunset over mountains", "Width": 441, "Height": 612, "Name": "Sunset"}'>
+            <p>Sunset Image Placeholder</p>
+            <div class="image-placeholder"></div>
+        </div>
+
+        <div class="generated-content" 
+             content-type="text" 
+             metadata='{"title": "Sunset Facts", "n_words": 100, "content": ["The sunset happens once a day.", "The time of the sunset depends on your position on earth.", "People often find sunsets romantic to watch."]}'>
+            <h2>Sunset Facts</h2>
+            <p>(Placeholder for generated text)</p>
+        </div>
+
+        <div class="generated-content" 
+             content-type="image"
+             metadata='{"Prompt": "A cartoon forest", "Width": 441, "Height": 612, "Name": "Forest"}'>
+            <p>Forest Image Placeholder</p>
+            <div class="image-placeholder"></div>
+        </div>
+
+        <div class="generated-content" 
+             content-type="text" 
+             metadata='{"title": "Forest Facts", "n_words": 100, "content": ["Forests cover about 31% of Earths land area.", "They provide habitat for over 80% of terrestrial species.", "Forests help regulate the planet’s climate by absorbing CO2."]}'>
+            <h2>Forest Facts</h2>
+            <p>(Placeholder for generated text)</p>
+        </div>
+    </div>
+
+    <script>
+        function showPage(pageId) {
+            // Hide all pages
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => page.classList.remove('active'));
+
+            // Show the selected page
+            const selectedPage = document.getElementById(pageId);
+            selectedPage.classList.add('active');
+        }
+    </script>
+</body>
+</html>
