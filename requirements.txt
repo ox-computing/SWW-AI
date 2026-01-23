@@ -4,5 +4,5 @@ pillow==10.4.0
 diffusers==0.32.2
 matplotlib==3.9.0
 pandas==2.2.2
-protobuf==5.29.3
+protobuf==7.34.0rc1
 accelerate==1.0.1
